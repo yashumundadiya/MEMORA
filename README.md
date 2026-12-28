@@ -57,6 +57,12 @@
    ./gradlew assembleDebug
    ```
 
+## Companion Website (`website/`)
+
+MEMORA also includes a standalone, zero-build responsive companion website inside the `website/` folder (`index.html`, `styles.css`, `app.js`, and shared visual assets). Open `website/index.html` in any browser—or deploy the `website/` folder to any static host—to explore the editorial showcase and use the interactive browser vault (stored privately in `localStorage`).
+
+The web vault uses the exact same `memora_backup.json` format as the Android app, so you can export your backup from Android and import it on the web (and vice versa).
+
 ## Tagline
 
 *"Your Life, Beautifully Remembered."*  

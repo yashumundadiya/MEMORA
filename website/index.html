@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEMORA — Your Personal Digital Memory Vault</title>
+  <meta name="description" content="MEMORA is an offline-first digital memory vault for preserving photos, videos, YouTube Unlisted links, notes, collections, and Time Capsules privately." />
+  <link rel="icon" type="image/jpeg" href="assets/ic_memora_foreground.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="MEMORA Home">
+        <img src="assets/ic_memora_foreground.jpg" alt="MEMORA emblem" class="brand-logo" />
+        <span class="brand-name">MEMORA</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#youtube-privacy">Privacy</a>
+        <a href="#vault">Web Vault</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+        </button>
+        <a href="#vault" class="btn btn-primary btn-sm">Open Vault</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Editorial Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Your Life, Beautifully Remembered.</p>
+          <h1>A quiet home for every moment you never want to lose.</h1>
+          <p class="hero-subtitle">
+            Preserve personal photos, videos, YouTube Unlisted links, heartfelt stories, special dates, and Digital Time Capsules — privately stored on your own device with zero forced cloud uploads.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#vault" class="btn btn-primary btn-lg">Open Interactive Web Vault</a>
+            <button id="heroSampleBtn" class="btn btn-outline btn-lg" type="button">Explore Sample Vault</button>
+          </div>
+          <div class="hero-trust">
+            <span>Offline-first storage</span>
+            <span aria-hidden="true">·</span>
+            <span>Android Backup JSON compatible</span>
+            <span aria-hidden="true">·</span>
+            <span>Light &amp; Dark modes</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="assets/img_hero_vault.jpg" alt="Warm linen journal, polaroids, and fountain pen on travertine table" class="hero-img" />
+            <div class="hero-floating-card">
+              <p class="floating-label">On This Day</p>
+              <p class="floating-title">Golden Hour Along the Coast</p>
+              <p class="floating-meta">Saved privately · 100% offline</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Feature Highlights -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Designed Like a Keepsake Journal</p>
+          <h2>Everything that matters, thoughtfully preserved.</h2>
+          <p>MEMORA combines the warmth of a private diary with the clarity of a modern photo and video archive — now available on both Android and the Web.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">◫</div>
+            <h3>Curated Collections</h3>
+            <p>Organize Childhood, College, Family, Travel Diaries, and 2026 Highlights into visual chapters with custom covers and descriptions.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">▶</div>
+            <h3>YouTube Unlisted Links</h3>
+            <p>Bookmark regular or Unlisted YouTube videos alongside personal notes, dates, and tags, with clean embedded playback inside your vault.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">◷</div>
+            <h3>Digital Time Capsules</h3>
+            <p>Write a reflection or seal a photograph until a meaningful future date — revisit promises and milestones when the day arrives.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">✦</div>
+            <h3>On This Day &amp; Timeline</h3>
+            <p>Grouped gracefully by Today, Yesterday, This Week, This Month, and Previous Years, with automatic throwbacks from past years.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⌘</div>
+            <h3>Smart Organization</h3>
+            <p>On-device keyword and tag analysis gently suggests the best collection while you write — never sending your memories to a server.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⇄</div>
+            <h3>Android ↔ Web Backup</h3>
+            <p>Export a single <code>memora_backup.json</code> from the MEMORA Android app and import it right below to browse and manage on desktop.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Privacy & YouTube Unlisted Transparency Banner -->
+    <section id="youtube-privacy" class="section">
+      <div class="container">
+        <div class="transparency-card">
+          <div class="transparency-image">
+            <img src="assets/img_onboarding_moments.jpg" alt="Vintage film camera and hardcover photo albums bathed in golden light" />
+          </div>
+          <div class="transparency-body">
+            <p class="eyebrow">Honest Privacy &amp; Ownership</p>
+            <h2>Your memories belong only to you.</h2>
+            <ul class="truth-list">
+              <li><strong>Private Local Storage:</strong> On Android, memories live in a local Room database protected by optional salted PIN &amp; biometric unlock. In this Web Vault, everything lives solely in your browser's <code>localStorage</code>.</li>
+              <li><strong>Unlisted Does Not Mean Private:</strong> Anyone who has an Unlisted YouTube link can potentially watch and share it.</li>
+              <li><strong>Bookmarks, Not Downloads:</strong> Saving a YouTube link does not download or permanently preserve the video if it is removed or embedding is disabled by the uploader.</li>
+            </ul>
+            <p class="editorial-quote">“Some moments deserve to live forever.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Web Memory Vault -->
+    <section id="vault" class="section section-alt vault-section">
+      <div class="container">
+        <div class="vault-topbar">
+          <div>
+            <p class="eyebrow" id="vaultGreetingDate">Your Private Browser Vault</p>
+            <h2 class="vault-heading">MEMORA Web Vault</h2>
+          </div>
+          <div class="vault-topbar-actions">
+            <button id="importJsonBtn" class="btn btn-outline btn-sm" type="button">Import JSON</button>
+            <input id="importJsonInput" type="file" accept="application/json,.json" hidden />
+            <button id="exportJsonBtn" class="btn btn-outline btn-sm" type="button">Export JSON</button>
+            <button id="addCollectionBtn" class="btn btn-secondary btn-sm" type="button">+ Collection</button>
+            <button id="addMemoryBtn" class="btn btn-primary btn-sm" type="button">+ Add Memory</button>
+          </div>
+        </div>
+
+        <!-- On This Day Spotlight -->
+        <div id="onThisDayContainer" class="otd-banner hidden" aria-live="polite"></div>
+
+        <!-- Vault Sub-Navigation Tabs -->
+        <div class="vault-tabs" role="tablist" aria-label="Vault Views">
+          <button class="vault-tab active" data-tab="timeline" role="tab" aria-selected="true" type="button">Timeline</button>
+          <button class="vault-tab" data-tab="collections" role="tab" aria-selected="false" type="button">Collections</button>
+          <button class="vault-tab" data-tab="favourites" role="tab" aria-selected="false" type="button">Favourites</button>
+          <button class="vault-tab" data-tab="calendar" role="tab" aria-selected="false" type="button">Calendar</button>
+          <button class="vault-tab" data-tab="capsules" role="tab" aria-selected="false" type="button">Time Capsules</button>
+          <button class="vault-tab" data-tab="insights" role="tab" aria-selected="false" type="button">Statistics</button>
+        </div>
+
+        <!-- Search & Filter Bar (shown on timeline/favourites) -->
+        <div id="vaultFilterBar" class="filter-bar">
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search title, story, tags, location, date..." aria-label="Search memories" />
+          </div>
+          <div class="filter-chips" id="typeFilterChips" role="group" aria-label="Filter by memory type">
+            <button class="chip active" data-filter="ALL" type="button">All</button>
+            <button class="chip" data-filter="PHOTO" type="button">Photos</button>
+            <button class="chip" data-filter="YOUTUBE" type="button">YouTube</button>
+            <button class="chip" data-filter="NOTE" type="button">Notes</button>
+            <button class="chip" data-filter="SPECIAL_DATE" type="button">Special Dates</button>
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="Sort memories">
+            <option value="NEWEST">Newest First</option>
+            <option value="OLDEST">Oldest First</option>
+            <option value="TITLE">Title A–Z</option>
+          </select>
+        </div>
+
+        <!-- Active collection filter pill -->
+        <div id="activeCollectionBanner" class="active-col-banner hidden">
+          <span id="activeCollectionText"></span>
+          <button id="clearCollectionFilterBtn" class="btn btn-text btn-sm" type="button">Show All Collections</button>
+        </div>
+
+        <!-- Main Vault View Container -->
+        <div id="vaultContent" class="vault-content"></div>
+
+        <!-- Vault Footer Utilities -->
+        <div class="vault-footer-tools">
+          <span id="vaultCountSummary" class="muted">0 memories · 0 collections</span>
+          <div class="vault-footer-btns">
+            <button id="loadSamplesBtn" class="btn btn-text btn-sm" type="button">Load Sample Memories</button>
+            <button id="clearVaultBtn" class="btn btn-text btn-sm danger-text" type="button">Clear Browser Vault</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <img src="assets/ic_memora_foreground.jpg" alt="MEMORA emblem" class="brand-logo" />
+          <span class="brand-name">MEMORA</span>
+        </div>
+        <p class="footer-tagline">Your Life, Beautifully Remembered.</p>
+      </div>
+      <p class="footer-note">“Some moments deserve to live forever.” · Offline-first Android &amp; Web Companion.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Add / Edit Memory Modal -->
+  <div id="memoryModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="memoryModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="memoryModalTitle">Preserve a Memory</h3>
+        <button class="icon-btn" data-close-modal="memoryModal" type="button" aria-label="Close">✕</button>
+      </div>
+      <form id="memoryForm" class="modal-form">
+        <input type="hidden" id="memId" />
+        <label class="field-label">Memory Type
+          <select id="memType" required>
+            <option value="PHOTO">Photo</option>
+            <option value="YOUTUBE">YouTube / Unlisted Link</option>
+            <option value="NOTE">Note / Story</option>
+            <option value="SPECIAL_DATE">Special Date / Anniversary</option>
+          </select>
+        </label>
+
+        <div id="photoFieldGroup" class="field-group">
+          <label class="field-label">Upload Photo (stored locally in browser)
+            <input id="memPhotoInput" type="file" accept="image/*" />
+          </label>
+          <div id="memPhotoPreviewWrap" class="media-preview hidden">
+            <img id="memPhotoPreview" alt="Selected photo preview" />
+          </div>
+        </div>
+
+        <div id="youtubeFieldGroup" class="field-group hidden">
+          <label class="field-label">YouTube or Unlisted Video URL
+            <input id="memYoutubeUrl" type="url" placeholder="https://youtu.be/... or youtube.com/watch?v=..." />
+          </label>
+          <p id="ytDetectHint" class="field-hint"></p>
+          <div class="notice-box">
+            Unlisted does not mean private: anyone with the link can view or share this video. Saving a link does not download or permanently preserve it.
+          </div>
+        </div>
+
+        <label class="field-label">Title *
+          <input id="memTitle" type="text" required placeholder="Give this moment a name" />
+        </label>
+
+        <label class="field-label">Story, Notes &amp; Reflections
+          <textarea id="memDescription" rows="4" placeholder="What do you want to remember about this moment?"></textarea>
+        </label>
+
+        <div class="field-row">
+          <label class="field-label">Memory Date
+            <input id="memDate" type="date" required />
+          </label>
+          <label class="field-label">Location (optional)
+            <input id="memLocation" type="text" placeholder="Where did this happen?" />
+          </label>
+        </div>
+
+        <label class="field-label">Collection
+          <select id="memCollection"></select>
+        </label>
+        <div id="smartSuggestionBar" class="smart-suggestion hidden">
+          <span id="smartSuggestionText"></span>
+          <button id="applySuggestionBtn" class="btn btn-text btn-sm" type="button">Apply</button>
+        </div>
+
+        <label class="field-label">Tags (comma-separated)
+          <input id="memTags" type="text" placeholder="travel, sunset, family" />
+        </label>
+
+        <div class="field-row">
+          <label class="checkbox-label">
+            <input id="memFavourite" type="checkbox" />
+            Mark as Favourite
+          </label>
+          <label class="checkbox-label">
+            <input id="memCapsuleToggle" type="checkbox" />
+            Seal as Time Capsule
+          </label>
+        </div>
+
+        <div id="capsuleDateGroup" class="field-group hidden">
+          <label class="field-label">Unlock Date
+            <input id="memCapsuleDate" type="date" />
+          </label>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-outline" data-close-modal="memoryModal" type="button">Cancel</button>
+          <button class="btn btn-primary" type="submit">Save to Vault</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Collection Modal -->
+  <div id="collectionModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="collectionModalTitle">
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-header">
+        <h3 id="collectionModalTitle">New Collection</h3>
+        <button class="icon-btn" data-close-modal="collectionModal" type="button" aria-label="Close">✕</button>
+      </div>
+      <form id="collectionForm" class="modal-form">
+        <label class="field-label">Collection Name *
+          <input id="colName" type="text" required placeholder="e.g., Summer in Kyoto" />
+        </label>
+        <label class="field-label">Description
+          <textarea id="colDesc" rows="2" placeholder="What chapter does this hold?"></textarea>
+        </label>
+        <label class="field-label">Cover Theme
+          <select id="colCover">
+            <option value="assets/img_hero_vault.jpg">Memory Journal</option>
+            <option value="assets/img_collection_travel.jpg">Coastal Travel</option>
+            <option value="assets/img_collection_family.jpg">Family &amp; Home</option>
+            <option value="assets/img_onboarding_moments.jpg">Vintage Film &amp; Albums</option>
+          </select>
+        </label>
+        <div class="modal-actions">
+          <button class="btn btn-outline" data-close-modal="collectionModal" type="button">Cancel</button>
+          <button class="btn btn-primary" type="submit">Create Collection</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Memory Detail Modal -->
+  <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-panel modal-panel-lg">
+      <div class="modal-header">
+        <span id="detailBadge" class="badge">Memory</span>
+        <div class="detail-header-actions">
+          <button id="detailFavBtn" class="icon-btn" type="button" aria-label="Toggle favourite">♡</button>
+          <button id="detailEditBtn" class="btn btn-outline btn-sm" type="button">Edit</button>
+          <button id="detailDeleteBtn" class="btn btn-text btn-sm danger-text" type="button">Delete</button>
+          <button class="icon-btn" data-close-modal="detailModal" type="button" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div id="detailBody" class="detail-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
