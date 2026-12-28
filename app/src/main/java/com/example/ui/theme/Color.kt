@@ -1,0 +1,32 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val WarmCream = Color(0xFFFAF7F2)
+val SoftCream = Color(0xFFF3EDE4)
+val PureWhite = Color(0xFFFFFFFF)
+val SoftBeige = Color(0xFFE8DED2)
+val WarmBorder = Color(0xFFDCD0C1)
+val DeepBrown = Color(0xFF554438)
+val DeepBrownDark = Color(0xFF3E3128)
+val MutedTerracotta = Color(0xFFC58B70)
+val TerracottaSoft = Color(0xFFF3E2D8)
+val DarkCharcoal = Color(0xFF292724)
+val MutedEspresso = Color(0xFF6B6259)
+val SubtleTaupe = Color(0xFF93897E)
+val SoftRoseError = Color(0xFF9E3F39)
+val RoseErrorContainer = Color(0xFFF8E1DF)
+
+val EspressoBackground = Color(0xFF1A1614)
+val EspressoSurface = Color(0xFF231F1C)
+val EspressoSurfaceVariant = Color(0xFF2F2925)
+val EspressoCard = Color(0xFF27221E)
+val EspressoBorder = Color(0xFF3D352F)
+val SandPrimary = Color(0xFFE8DED2)
+val SandOnPrimary = Color(0xFF2E241C)
+val TerracottaDark = Color(0xFFD79E83)
+val TerracottaDarkContainer = Color(0xFF4A3126)
+val WarmIvoryText = Color(0xFFF5EFE7)
+val WarmMutedText = Color(0xFFBEB2A4)
+val DarkError = Color(0xFFE58C86)
+val DarkErrorContainer = Color(0xFF562825)

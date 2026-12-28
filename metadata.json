@@ -1,0 +1,6 @@
+{
+  "name": "MEMORA",
+  "description": "Your personal digital memory vault for preserving photos, videos, YouTube links, notes, collections, and special moments privately offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

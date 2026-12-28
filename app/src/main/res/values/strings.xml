@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">MEMORA</string>
+    <string name="app_tagline">Your Life, Beautifully Remembered.</string>
+    <string name="app_final_tagline">Some moments deserve to live forever.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_memories">Memories</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_search">Search</string>
+
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_start">Enter Your Vault</string>
+    <string name="onboarding_title_1">Your Private Digital\nMemory Vault</string>
+    <string name="onboarding_body_1">Collect photos, videos, heartfelt stories, and special dates in one calm, timeless sanctuary stored privately on your device.</string>
+    <string name="onboarding_title_2">Curate Every Chapter\nof Your Life</string>
+    <string name="onboarding_body_2">Organize memories into beautiful collections, revisit them on your timeline, and seal future notes inside Digital Time Capsules.</string>
+    <string name="onboarding_title_3">Save &amp; Watch\nYouTube Memories</string>
+    <string name="onboarding_body_3">Save normal or Unlisted YouTube links with custom notes and play them inside MEMORA. Note: Unlisted links are not private—anyone with the link can watch them, and saving a link does not download the video.</string>
+
+    <string name="add_memory_title">Preserve a Moment</string>
+    <string name="add_photos">Upload Photos</string>
+    <string name="add_videos">Upload Videos</string>
+    <string name="add_youtube">Add YouTube Link</string>
+    <string name="add_share_info">Share Video to MEMORA</string>
+    <string name="add_write_memory">Write a Memory</string>
+    <string name="add_special_date">Add a Special Date</string>
+    <string name="add_collection">Create a Memory Collection</string>
+
+    <string name="youtube_unlisted_notice">Unlisted does not mean private: anyone with the link can view or share this video. Saving a link in MEMORA bookmarks it here—it does not download or permanently preserve the video if removed from YouTube.</string>
+
+    <string name="notification_channel_name">Throwback Memories</string>
+    <string name="notification_channel_desc">Gentle reminders for On This Day memories and unlocked Time Capsules.</string>
+    <string name="notification_throwback_title">On This Day in Your Vault</string>
+
+    <string name="lock_title">MEMORA Vault Locked</string>
+    <string name="lock_subtitle">Enter your 4-digit PIN or use biometrics to open your memories.</string>
+    <string name="lock_biometric_prompt_title">Unlock MEMORA</string>
+    <string name="lock_biometric_prompt_subtitle">Verify your identity to access your private memory vault</string>
+    <string name="lock_use_biometric">Use Biometrics</string>
+    <string name="lock_wrong_pin">Incorrect PIN. Please try again.</string>
+
+    <string name="empty_memories_title">Your Story Starts Here</string>
+    <string name="empty_memories_body">Tap the + button to save your first photo, video, YouTube link, or personal reflection.</string>
+    <string name="empty_favourites_title">No Favourites Yet</string>
+    <string name="empty_favourites_body">Tap the heart on any cherished memory to keep it close in this quiet corner.</string>
+    <string name="empty_search_title">No Matching Memories</string>
+    <string name="empty_search_body">Try another keyword, tag, collection, or clear a filter.</string>
+    <string name="empty_on_this_day">No memories recorded on this date in previous years yet.</string>
+</resources>
